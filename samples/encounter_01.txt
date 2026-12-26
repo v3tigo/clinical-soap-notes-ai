@@ -1,0 +1,4 @@
+Doctor: What brings you in today?
+Patient: I've had a dry cough and mild fatigue for four days, no fever or chest pain.
+Doctor: Your temperature is 37.2C, blood pressure 118/76, oxygen saturation 99%, and lungs are clear.
+Doctor: This looks like a mild viral upper respiratory infection. Stay hydrated, rest, use honey for cough, and follow up in 7 days or sooner if you develop high fever or shortness of breath.
